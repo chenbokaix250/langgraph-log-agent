@@ -1,0 +1,38 @@
+# 忽略虚拟环境
+venv/
+.venv/
+env/
+
+# 忽略Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 忽略IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 忽略环境配置（包含API Key）
+.env
+.env.local
+
+# 忽略知识库数据（可选，如果想共享知识库可去掉）
+knowledge/chromadb/
+knowledge/json_records/
+knowledge/generated_skills/
+knowledge/reports/
+
+# 忽略日志文件
+*.log
+
+# 忽略测试输出
+.pytest_cache/
+.coverage
+
+# 忽略打包文件
+dist/
+build/
+*.egg-info/
